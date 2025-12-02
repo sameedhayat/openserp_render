@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: openserp
+    env: docker
+    plan: free
+    dockerfilePath: Dockerfile
+    autoDeploy: false
+    envVars:
+      PORT: 7000
